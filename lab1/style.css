@@ -1,0 +1,215 @@
+html, body, h1, h2,
+h3, p, ol, ul, li, a {
+    padding: 0;
+    border: 0;
+    margin: 0;
+    font-size: 100%;
+    font: inherit;
+}
+
+body {
+    padding: 20px 20px 20px 20px;
+}
+
+h1 {
+    margin: 10px 0 15px 0;
+    color: #7facaa;
+}
+
+h2 {
+    margin: 10px 0 20px 0;
+    color: #7facaa;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+h3 {
+    margin: 15px 0 15px 0;
+    border-bottom: 1px solid #CCCCCC;
+    padding-bottom: 3px;
+    color: #7facaa;
+}
+
+ul {
+    padding: 0 0 0 50px;
+}
+
+ol {
+    padding: 0 0 0 50px;
+}
+
+.nav {
+    padding-left: 0;
+    text-align: center;
+}
+
+.nav a {
+    color: #0000af;
+    text-decoration: none;
+}
+
+.nav li {
+    display: inline;
+}
+
+.recipes {
+    list-style-type: none;
+    padding: 0;
+}   
+
+.recipes li {
+    border: 1px solid #b56663;
+    padding-left: 0;
+    margin-bottom: 4px;
+}
+
+.recipes h3 {
+    border-bottom: 0px;
+}
+
+.recipes a {
+    color: #7facaa;
+    text-decoration: none;
+}
+
+body {
+    padding: 0 0 0 0;
+}
+
+.header {
+    padding: 10px 10px 10px 10px;
+    background-color: #b56663;
+}
+
+.header a {
+    color: #ffffff;
+}
+
+.header h1 {
+    color: #ffffff;
+    text-align: center;
+}
+
+.main-content {
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    border: 1px solid #dddddd;
+    margin: 30px auto 0 auto;
+}
+
+.photos li{
+    display: inline;
+    list-style-type: none;
+    padding: 0;
+    padding-left: 11px;
+}
+
+.photos li img{
+    width: 30%;
+}
+
+.header img{
+    display: block;
+    margin: 0 auto 0 auto;
+    width: 30%;
+}
+
+.recipes img{
+    float: left;
+    width: 73px;
+    padding-right: 10px;
+}
+
+body{
+    background-color: #5f5f5f;
+    background-image: url(images/background.png);
+    background-position:s top left;
+    background-size: 10%;
+    background-repeat: repeat;
+    font-family: Arial, Helvetica,"Times New Roman" , sans-serif;
+}
+
+.main-content{
+    background-color: #ffffff;
+}
+
+.featured-image img{
+    width: 500px;
+    height: 246px;
+}
+
+.featured-image h3{
+    margin: 0;
+    background-color: #333333;
+    color: #ffffffff;
+    padding: 5px 0 5px 15px;
+    text-transform: uppercase;
+}
+
+.footer p{
+    text-transform: uppercase;
+    background-color: #aaaaaaaa;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: italic;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    background-color: #b56663;
+}
+
+.main-content p{
+    line-height: 26px;
+}
+
+label, input{
+    display: block;
+}
+
+label{
+    margin-bottom: 15px;
+}
+input{
+    margin-bottom: 25px;
+    width: 500px;
+}
+
+input[type=submit]{
+    width: 120px;
+    font-size: 15px;
+}
+input[type=text], input[type=email]{
+    border: 2px solid #7facaa;
+    font-size: 24px;
+    padding: 7px;
+    width: 482px;
+}
+textarea{
+    width: 493px;
+    height: 400px;
+    border: 2px solid #7facaa;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+input[type=checkbox]{
+    display: inline;
+    height: 15px;
+    width: 40px;
+}
+
+label[for=news]{
+    display: inline;
+    height: 10px;
+    width: 30px;
+    font-size: 20px;
+}
+
+.featured-image a{
+    text-decoration: none;
+    color: #ffffffff;
+}
+
